@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environment (never upload it)
+venv/
+.venv/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dataset: stays on your laptop. Delete the next line if your instructor
+# says the images may be uploaded (300 tiny images is fine for GitHub).
+data/
